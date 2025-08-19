@@ -1,0 +1,9 @@
+
+# Ignore Colab checkpoints
+.ipynb_checkpoints/
+
+# Ignore large data and model folders
+AI_Tutor_ChromaDB/
+Education-Dialogue-Dataset/
+mistral-tutor-adapter/
+formatted_dataset.jsonl
